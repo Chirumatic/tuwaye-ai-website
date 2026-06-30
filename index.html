@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuwaye AI — Speech Without Barriers</title>
+  <link rel="icon" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <img src="assets/images/tuwayelogo.png" alt="Tuwaye AI" />
+        <span>Tuwaye AI</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How it Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#download" class="btn-primary nav-cta">Get the App</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#download" class="btn-primary">Get the App</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🎙️ Trusted by Speech Specialists</div>
+      <h1>Speech Without<br /><span class="gradient-text">Barriers</span></h1>
+      <p class="hero-sub">Easing communication through voice technology — in English and Luganda. Start your journey to clear communication today.</p>
+      <div class="hero-actions">
+        <a href="#download" class="btn-primary btn-lg">Get Started Free</a>
+        <a href="#how-it-works" class="btn-outline btn-lg">See How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Exercise Types</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">AI</span>
+          <span class="stat-label">Powered</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div class="phone-header">
+            <span class="phone-title">Let's Talk</span>
+            <span class="phone-lang">EN | LG</span>
+          </div>
+          <div class="phone-mic-area">
+            <div class="mic-ring outer"></div>
+            <div class="mic-ring inner"></div>
+            <div class="mic-btn">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                <path d="M12 1a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0V5a4 4 0 0 1 4-4z"/>
+                <path d="M19 10a7 7 0 0 1-14 0" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <line x1="12" y1="19" x2="12" y2="23" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="phone-transcript">
+            <span class="transcript-label">Tap the mic to speak</span>
+            <div class="transcript-box">Oli otya? Ndi bulungi...</div>
+          </div>
+          <div class="phone-actions">
+            <div class="phone-action-btn">▶ Play Audio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container">
+      <span>✓ Voice Analysis</span>
+      <span>✓ Daily Progress Tracking</span>
+      <span>✓ Safe &amp; Private</span>
+      <span>✓ Smart AI Assistant</span>
+      <span>✓ Works Offline</span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">What We Offer</div>
+      <h2>Everything you need to speak with confidence</h2>
+      <p class="section-sub">Tuwaye AI combines cutting-edge speech AI with a personalized therapy experience — built specifically for Uganda.</p>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#E6F9F2;">🎤</div>
+          <h3>Let's Talk</h3>
+          <p>Speak freely and let our AI transcribe your words in real time. Hear it played back in your language with natural regional voices.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#EFF4FF;">🔊</div>
+          <h3>Text-to-Speech</h3>
+          <p>High-quality Luganda and Ugandan English voices powered by Sunbird Spark-TTS-SALT — so your message is always heard clearly.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#FFF7E6;">📊</div>
+          <h3>Speech Scoring</h3>
+          <p>Get instant pronunciation and fluency scores after every practice session. Know exactly which sounds to work on.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#F5E6FF;">🏋️</div>
+          <h3>Therapy Exercises</h3>
+          <p>Five categories — sound practice, word building, sentence construction, breathing control, and mouth muscle training.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#E6F9F2;">🌍</div>
+          <h3>Bilingual Support</h3>
+          <p>Full English and Luganda UI, speech recognition, and synthesis. Switch languages with a single tap, any time.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#FFF0F0;">📈</div>
+          <h3>Progress Tracking</h3>
+          <p>Track your therapy journey session by session. View past sessions, ratings, and assigned exercises from your therapist.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-label">Simple Process</div>
+      <h2>How Tuwaye AI works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Record Your Voice</h3>
+          <p>Tap the mic on the Let's Talk screen and speak naturally — in English or Luganda.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>AI Transcribes</h3>
+          <p>Our fine-tuned Whisper model, optimized for Ugandan speech patterns, converts your audio to text instantly.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Get Feedback</h3>
+          <p>Hear your message played back, review your speech score, and save phrases for quick reuse.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Track Progress</h3>
+          <p>Your therapy dashboard shows your improvement over time — sessions, scores, and assigned exercises.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXERCISES -->
+  <section class="exercises">
+    <div class="container exercises-inner">
+      <div class="exercises-text">
+        <div class="section-label">Therapy Exercises</div>
+        <h2>Practice just 5 minutes today for big results</h2>
+        <p>Structured exercises designed with speech specialists to build confidence and clarity one session at a time.</p>
+        <ul class="exercise-list">
+          <li><span class="ex-icon">👄</span> Mouth Exercises — strengthen speech muscles</li>
+          <li><span class="ex-icon">🔤</span> Sound Practice — master individual phonemes</li>
+          <li><span class="ex-icon">📝</span> Word Practice — build vocabulary and pronunciation</li>
+          <li><span class="ex-icon">💬</span> Sentence Practice — complete phrase construction</li>
+          <li><span class="ex-icon">🌬️</span> Breathing Exercise — control breath for fluency</li>
+        </ul>
+        <a href="#download" class="btn-primary">Start Practicing</a>
+      </div>
+      <div class="exercises-visual">
+        <div class="exercise-cards-stack">
+          <div class="ex-card ex-card-1">
+            <div class="ex-card-icon">🔤</div>
+            <div>
+              <div class="ex-card-title">Sound Practice</div>
+              <div class="ex-card-sub">Master /ng/, /ny/, /a/, /e/, /i/</div>
+            </div>
+            <div class="ex-score">92%</div>
+          </div>
+          <div class="ex-card ex-card-2">
+            <div class="ex-card-icon">💬</div>
+            <div>
+              <div class="ex-card-title">Sentence Practice</div>
+              <div class="ex-card-sub">Oli otya? Ndi bulungi.</div>
+            </div>
+            <div class="ex-score">87%</div>
+          </div>
+          <div class="ex-card ex-card-3">
+            <div class="ex-card-icon">🌬️</div>
+            <div>
+              <div class="ex-card-title">Breathing</div>
+              <div class="ex-card-sub">4-4-4 box breathing</div>
+            </div>
+            <div class="ex-score">✓</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-label">Pricing</div>
+      <h2>Start free, unlock more when you're ready</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-name">Free</div>
+          <div class="plan-price">UGX 0 <span>/month</span></div>
+          <ul class="plan-features">
+            <li>✓ Let's Talk — unlimited recording</li>
+            <li>✓ 3 quick phrases saved</li>
+            <li>✓ Basic practice exercises</li>
+            <li>✓ English &amp; Luganda ASR</li>
+            <li class="dimmed">✗ Full therapy dashboard</li>
+            <li class="dimmed">✗ Advanced speech scoring</li>
+            <li class="dimmed">✗ Session history</li>
+          </ul>
+          <a href="#download" class="btn-outline btn-full">Get Started</a>
+        </div>
+        <div class="pricing-card pricing-card-featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price">UGX 15,000 <span>/month</span></div>
+          <ul class="plan-features">
+            <li>✓ Everything in Free</li>
+            <li>✓ Unlimited quick phrases</li>
+            <li>✓ Full therapy dashboard</li>
+            <li>✓ Advanced speech scoring</li>
+            <li>✓ Session history &amp; progress</li>
+            <li>✓ Guardian access</li>
+            <li>✓ Assigned exercises</li>
+          </ul>
+          <a href="#download" class="btn-primary btn-full">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CTA -->
+  <section class="download" id="download">
+    <div class="container download-inner">
+      <h2>Ready to speak without barriers?</h2>
+      <p>Download Tuwaye AI and start your journey to clearer communication today.</p>
+      <div class="download-btns">
+        <a href="#" class="store-btn">
+          <span class="store-icon">▶</span>
+          <span><small>Get it on</small><br/>Google Play</span>
+        </a>
+        <a href="#" class="store-btn">
+          <span class="store-icon">🍎</span>
+          <span><small>Download on the</small><br/>App Store</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">Get In Touch</div>
+      <h2>Have questions? We'd love to hear from you.</h2>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <textarea placeholder="Your message..." rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/tuwayelogo.png" alt="Tuwaye AI" />
+        <span>Tuwaye AI</span>
+        <p>Easing communication through voice technology.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it Works</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#contact">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Tuwaye AI. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
